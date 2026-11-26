@@ -17,7 +17,7 @@ Snake Math é um jogo sério educacional que combina a movimentação clássica 
 
 ## Como jogar sem instalar nada
 
-Abra a versão web: **<COLE AQUI O LINK DO JOGO>**
+Abra a versão web: **https://felipekockmendonca.github.io/snake_math/**
 
 A pasta `docs/` contém o jogo exportado para navegador (é dela que o GitHub Pages publica).
 
@@ -54,7 +54,7 @@ No Reino dos Números, os sinais se embaralharam. Numi, a pequena cobra, ainda l
 
 - A partida começa com uma contagem 3, 2, 1 e mostra os controles na tela.
 - Ao errar, o jogo mostra a conta resolvida e de qual operação veio o número escolhido (ex.: `8 - 6 = 2 • 14 seria 8 + 6`).
-- Modos: Aventura (todas as operações por nível), Treino + − e Treino × ÷, com velocidade Calma, Normal ou Rápida.
+- Modos: Aventura (quatro capítulos, cada um com as suas operações), Treino + − e Treino × ÷, com velocidade Calma, Normal ou Rápida.
 - A Aventura tem 4 capítulos de 10 acertos, cada um aberto por uma cena ilustrada: Vale da Soma (+ −), Torres da Multiplicação (×), Ponte da Divisão (÷ e termo faltando) e Núcleo Infernal (contas com duas operações, como `6 + 2 × 2`). Completar os 40 acertos mostra a cena final do reino restaurado.
 - Os treinos terminam com 30 acertos.
 - A partir do nível 3 as alternativas ficam mais próximas da resposta; no capítulo 3 aparecem contas com termo faltando (`8 + ? = 14`).
@@ -62,12 +62,11 @@ No Reino dos Números, os sinais se embaralharam. Numi, a pequena cobra, ainda l
 - A história e o Como Jogar são apresentados em cenas ilustradas antes da primeira partida.
 - O Game Over mostra os acertos por sinal e qual sinal treinar; na vitória, de 1 a 3 estrelas conforme as vidas que sobraram.
 - O recorde do modo Aventura fica salvo no computador.
-
 - A cobra anda automaticamente em uma grade, cresce ao acertar e não pode inverter a direção imediatamente.
 - Cada operação possui exatamente duas respostas no campo: uma correta e uma alternativa plausível.
 - Acertos concedem 10 pontos; erros matemáticos removem uma das três vidas.
 - Colisões com parede ou com o próprio corpo custam uma vida e a cobra volta ao tamanho inicial.
-- A cada cinco acertos o nível sobe, novas operações são liberadas e a velocidade aumenta com limite seguro.
+- A cada cinco acertos o nível sobe e a velocidade aumenta com limite seguro; na Aventura, as operações novas chegam a cada capítulo.
 - Divisões são sempre exatas e subtrações não geram resultado negativo.
 
 ## Modo demonstração
