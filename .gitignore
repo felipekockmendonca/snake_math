@@ -2,11 +2,17 @@
 .godot/
 !/.godot/extension_list.cfg
 
-# Arquivos de exportação (opcional, mas recomendado)
-export_presets.cfg
+# Pastas de exportação temporárias
 /export/
 /builds/
+
+# Pacotes locais: só o executável de entrega fica no repositório
+*.zip
+!executavel/SnakeMath_Windows.zip
 
 # Arquivos do sistema operacional
 .DS_Store
 Thumbs.db
+
+# Executáveis extraídos
+*.exe
